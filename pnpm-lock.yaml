@@ -1,0 +1,13 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: false
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      dsh-meteor-startup:
+        specifier: link:C:/Users/AORUS/.gemini/antigravity/scratch/dsh-meteor-startup
+        version: link:../../../.gemini/antigravity/scratch/dsh-meteor-startup
